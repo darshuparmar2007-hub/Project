@@ -1,0 +1,488 @@
+
+/* =====================================
+   1. COMMON CSS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.room-page {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f5f7f6;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+}
+
+/* =====================================
+   2. HEADER
+===================================== */
+
+.room-header {
+    width: 100%;
+    min-height: 83px;
+    background-color: #426e62;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+}
+
+.room-logo {
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.room-header nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.room-header nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.room-header nav a:hover,
+.room-header nav a.active {
+    color: #d5e8df;
+    border-bottom: 2px solid white;
+    padding-bottom: 7px;
+}
+
+/* =====================================
+   3. HERO SECTION
+===================================== */
+
+.room-hero {
+    width: 100%;
+    min-height: 280px;
+    background: linear-gradient(
+        rgba(24, 58, 48, 0.75),
+        rgba(24, 58, 48, 0.75)
+    ),
+    url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1600");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+    color: white;
+}
+
+.room-hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.room-hero p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* =====================================
+   4. SEARCH SECTION
+===================================== */
+
+.room-search {
+    width: 90%;
+    max-width: 1100px;
+    margin: -35px auto 40px;
+    padding: 22px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+
+    display: flex;
+    gap: 15px;
+    position: relative;
+}
+
+.room-search input {
+    flex: 1;
+    min-width: 0;
+    height: 48px;
+    padding: 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+.room-search select {
+    width: 220px;
+    height: 48px;
+    padding: 0 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: white;
+    outline: none;
+}
+
+.room-search input:focus,
+.room-search select:focus {
+    border-color: #426e62;
+}
+
+/* =====================================
+   5. ROOM LIST SECTION
+===================================== */
+
+.room-list-section {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.room-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 15px;
+}
+
+.room-heading h2 {
+    color: #426e62;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.room-heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+.room-heading span {
+    background-color: #e3eee9;
+    color: #426e62;
+    padding: 10px 18px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* =====================================
+   6. ROOM GRID
+===================================== */
+
+.room-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* =====================================
+   7. ROOM CARD
+===================================== */
+
+.room-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.room-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
+}
+
+.room-card > img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+/* =====================================
+   8. ROOM CARD CONTENT
+===================================== */
+
+.room-card-content {
+    padding: 20px;
+}
+
+.room-card-content h3 {
+    font-size: 21px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.room-location {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.room-rent {
+    color: #426e62;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.room-rent small {
+    font-size: 14px;
+    color: #777;
+    font-weight: normal;
+}
+
+/* =====================================
+   9. ROOM DETAILS
+===================================== */
+
+.room-details {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.room-details span {
+    background-color: #e8f1ec;
+    color: #426e62;
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.room-address {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.room-card-content h4 {
+    color: #333;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* =====================================
+   10. FACILITIES
+===================================== */
+
+.room-facilities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.room-facilities span {
+    background-color: #f1f4f2;
+    color: #555;
+    padding: 7px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+/* =====================================
+   11. OWNER DETAILS
+===================================== */
+
+.room-owner {
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    margin-bottom: 15px;
+}
+
+.room-owner p {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* =====================================
+   12. ROOM STATUS
+===================================== */
+
+.room-status {
+    display: inline-block;
+    background-color: #e1f4e8;
+    color: #238346;
+    padding: 7px 13px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* =====================================
+   13. CONTACT BUTTON
+===================================== */
+
+.room-contact-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background-color: #426e62;
+    color: white;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.room-contact-btn:hover {
+    background-color: #315548;
+}
+
+/* =====================================
+   14. NO ROOM FOUND
+===================================== */
+
+.no-room {
+    grid-column: 1 / -1;
+    text-align: center;
+    background-color: white;
+    padding: 60px 20px;
+    border-radius: 10px;
+}
+
+.no-room h3 {
+    color: #426e62;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.no-room p {
+    color: #777;
+}
+
+/* =====================================
+   15. FOOTER
+===================================== */
+
+.room-footer {
+    width: 100%;
+    background-color: #426e62;
+    color: white;
+    text-align: center;
+    padding: 22px 15px;
+    margin-top: 60px;
+}
+
+.room-footer p {
+    font-size: 14px;
+}
+
+/* =====================================
+   16. TABLET RESPONSIVE
+===================================== */
+
+@media screen and (max-width: 992px) {
+
+    .room-header {
+        padding: 0 30px;
+    }
+
+    .room-header nav {
+        gap: 20px;
+    }
+
+    .room-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .room-hero h1 {
+        font-size: 35px;
+    }
+}
+
+/* =====================================
+   17. MOBILE RESPONSIVE
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+    .room-header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 15px;
+    }
+
+    .room-logo {
+        font-size: 27px;
+    }
+
+    .room-header nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .room-header nav a {
+        font-size: 13px;
+    }
+
+    .room-hero {
+        min-height: 230px;
+    }
+
+    .room-hero h1 {
+        font-size: 28px;
+    }
+
+    .room-hero p {
+        font-size: 14px;
+    }
+
+    .room-search {
+        flex-direction: column;
+        width: 92%;
+        padding: 15px;
+        margin-top: -25px;
+    }
+
+    .room-search input,
+    .room-search select {
+        width: 100%;
+    }
+
+    .room-list-section {
+        width: 92%;
+        margin-top: 35px;
+    }
+
+    .room-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .room-heading h2 {
+        font-size: 25px;
+    }
+
+    .room-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .room-card > img {
+        height: 210px;
+    }
+
+    .room-footer {
+        margin-top: 35px;
+    }
+}

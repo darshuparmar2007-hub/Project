@@ -1,0 +1,514 @@
+
+/* ================================
+   COMMON CSS
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hostel-page {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f5f7f6;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+}
+
+/* ================================
+   HERO SECTION
+================================ */
+
+.hostel-hero {
+    width: 100%;
+    min-height: 300px;
+    padding: 60px 25px;
+
+    background:
+        linear-gradient(
+            rgba(25, 55, 45, 0.75),
+            rgba(25, 55, 45, 0.75)
+        ),
+        url("https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=1400")
+        center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hostel-hero-content {
+    max-width: 750px;
+    color: white;
+}
+
+.hostel-hero-content span {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #d5e8dd;
+}
+
+.hostel-hero h1 {
+    font-size: 44px;
+    margin: 15px 0;
+}
+
+.hostel-hero p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* ================================
+   SEARCH SECTION
+================================ */
+
+.hostel-search-section {
+    max-width: 1200px;
+    margin: -30px auto 50px;
+    padding: 25px;
+
+    background: white;
+    border-radius: 10px;
+
+    position: relative;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.hostel-search-box {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.hostel-search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 16px;
+
+    border: 1px solid #ddd;
+    border-radius: 5px;
+
+    outline: none;
+    font-size: 15px;
+}
+
+.hostel-search-box input:focus {
+    border-color: #426e62;
+}
+
+.hostel-search-box button {
+    padding: 0 30px;
+    border: none;
+    border-radius: 5px;
+
+    background: #426e62;
+    color: white;
+
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.hostel-search-box button:hover {
+    background: #31564b;
+}
+
+.hostel-filters {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.hostel-filters select {
+    width: 100%;
+    padding: 13px;
+
+    border: 1px solid #ddd;
+    border-radius: 5px;
+
+    background: white;
+    color: #555;
+
+    outline: none;
+    cursor: pointer;
+}
+
+.hostel-filters select:focus {
+    border-color: #426e62;
+}
+
+/* ================================
+   HOSTEL LIST SECTION
+================================ */
+
+.hostel-list-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px 70px;
+}
+
+.hostel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.hostel-heading span {
+    color: #426e62;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hostel-heading h2 {
+    color: #263b33;
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.hostel-heading p {
+    color: #777;
+    font-size: 14px;
+}
+
+.hostel-heading strong {
+    color: #426e62;
+    font-size: 15px;
+}
+
+/* ================================
+   HOSTEL GRID
+================================ */
+
+.hostel-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.hostel-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.hostel-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Hostel Image */
+
+.hostel-image {
+    width: 100%;
+    height: 220px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hostel-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.hostel-card:hover .hostel-image img {
+    transform: scale(1.05);
+}
+
+.hostel-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+
+    padding: 7px 13px;
+    border-radius: 4px;
+
+    background: #426e62;
+    color: white;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* ================================
+   HOSTEL CARD CONTENT
+================================ */
+
+.hostel-card-content {
+    padding: 20px;
+}
+
+.hostel-card-content h3 {
+    color: #263b33;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.hostel-location {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.hostel-rent {
+    color: #426e62;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.hostel-rent small {
+    color: #888;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.hostel-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.hostel-details span {
+    padding: 8px 10px;
+    background: #f0f5f2;
+    color: #426e62;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.hostel-address {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.hostel-card-content h4 {
+    color: #333;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+/* Facilities */
+
+.hostel-facilities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    padding-bottom: 18px;
+    border-bottom: 1px solid #eee;
+}
+
+.hostel-facilities span {
+    padding: 6px 10px;
+    border: 1px solid #dce7e1;
+    border-radius: 4px;
+
+    color: #555;
+    font-size: 12px;
+}
+
+/* Owner Details */
+
+.hostel-owner {
+    margin-top: 15px;
+}
+
+.hostel-owner p {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.hostel-owner b {
+    color: #333;
+}
+
+/* Availability */
+
+.hostel-status {
+    display: inline-block;
+    margin-top: 8px;
+    margin-bottom: 15px;
+
+    padding: 6px 12px;
+    border-radius: 4px;
+
+    background: #e6f4ea;
+    color: #278044;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Contact Button */
+
+.hostel-contact-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+
+    background: #426e62;
+    color: white;
+
+    text-align: center;
+    text-decoration: none;
+
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.hostel-contact-btn:hover {
+    background: #31564b;
+}
+
+/* ================================
+   NO RESULTS
+================================ */
+
+.hostel-no-results {
+    grid-column: 1 / -1;
+    padding: 60px 20px;
+
+    background: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.hostel-no-results h3 {
+    color: #426e62;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.hostel-no-results p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* ================================
+   FOOTER
+================================ */
+
+.hostel-footer {
+    width: 100%;
+    padding: 22px 15px;
+    background: #263b33;
+    color: white;
+    text-align: center;
+}
+
+.hostel-footer p {
+    font-size: 14px;
+    color: #d1d9d5;
+}
+
+/* ================================
+   TABLET RESPONSIVE
+================================ */
+
+@media (max-width: 992px) {
+
+    .hostel-search-section {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .hostel-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hostel-filters {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ================================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+
+    .hostel-hero {
+        min-height: 260px;
+        padding: 45px 20px;
+    }
+
+    .hostel-hero h1 {
+        font-size: 32px;
+    }
+
+    .hostel-hero p {
+        font-size: 14px;
+    }
+
+    .hostel-search-section {
+        margin: -20px 15px 40px;
+        padding: 18px;
+    }
+
+    .hostel-search-box {
+        flex-direction: column;
+    }
+
+    .hostel-search-box button {
+        padding: 13px;
+    }
+
+    .hostel-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hostel-heading h2 {
+        font-size: 25px;
+    }
+
+    .hostel-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hostel-image {
+        height: 230px;
+    }
+}
+
+/* ================================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 480px) {
+
+    .hostel-filters {
+        grid-template-columns: 1fr;
+    }
+
+    .hostel-list-section {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .hostel-hero h1 {
+        font-size: 27px;
+    }
+
+    .hostel-card-content {
+        padding: 16px;
+    }
+}

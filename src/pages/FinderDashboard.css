@@ -1,0 +1,151 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.finder-dashboard {
+    font-family: Arial, sans-serif;
+    background: #f5f7f6;
+    min-height: 100vh;
+}
+
+.finder-header {
+    height: 80px;
+    background: #426e62;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 6%;
+}
+
+.finder-header h2 {
+    font-size: 30px;
+}
+
+.finder-header nav {
+    display: flex;
+    gap: 15px;
+}
+
+.finder-header button {
+    background: white;
+    color: #426e62;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.finder-hero {
+    min-height: 280px;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.45),
+        rgba(0, 0, 0, 0.45)
+    ), url("https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=1400");
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 7%;
+    color: white;
+}
+
+.finder-hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.finder-hero p {
+    font-size: 22px;
+}
+
+.category-section {
+    padding: 55px 6%;
+    text-align: center;
+}
+
+.category-section h2 {
+    color: #263b35;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.category-section > p {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.category-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-7px);
+}
+
+.category-icon {
+    font-size: 55px;
+    margin-bottom: 18px;
+}
+
+.category-card h3 {
+    color: #426e62;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.category-card p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.category-card button {
+    background: #426e62;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.category-card button:hover {
+    background: #315448;
+}
+
+.finder-footer {
+    background: #263b35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .category-container {
+        grid-template-columns: 1fr;
+    }
+
+    .finder-header {
+        padding: 0 4%;
+    }
+
+    .finder-hero h1 {
+        font-size: 30px;
+    }
+}
