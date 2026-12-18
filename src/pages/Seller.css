@@ -1,0 +1,354 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.seller-dashboard {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f5f6fc;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.seller-container {
+    width: 100%;
+    padding: 30px 35px;
+}
+
+/* Welcome Section */
+
+.seller-welcome-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.seller-welcome-section h1 {
+    font-size: 36px;
+    color: #17192d;
+    margin: 0 0 12px;
+}
+
+.seller-welcome-section p {
+    font-size: 18px;
+    color: #414761;
+    margin: 0;
+}
+
+.add-property-btn {
+    background-color: #426e62;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 9px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Statistics Cards */
+
+.seller-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 27px;
+}
+
+.stat-card {
+    min-height: 145px;
+    padding: 22px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid transparent;
+}
+
+.properties-stat {
+    background-color: #e3f3ef;
+    border-color: #c9e8df;
+}
+
+.bookings-stat {
+    background-color: #e3efff;
+    border-color: #c8ddfa;
+}
+
+.pending-stat {
+    background-color: #fff0e5;
+    border-color: #f6dfca;
+}
+
+.earnings-stat {
+    background-color: #f0e6ff;
+    border-color: #dfcefa;
+}
+
+.stat-icon {
+    width: 75px;
+    height: 75px;
+    min-width: 75px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255,255,255,0.55);
+    font-size: 35px;
+}
+
+.stat-card h3 {
+    font-size: 17px;
+    margin: 0 0 7px;
+    color: #17192d;
+}
+
+.stat-card h2 {
+    font-size: 32px;
+    margin: 0 0 5px;
+    color: #17192d;
+}
+
+.stat-card p {
+    font-size: 14px;
+    color: #414761;
+    margin: 0;
+}
+
+/* Common Sections */
+
+.seller-section {
+    background-color: white;
+    border: 1px solid #dfe3ed;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 17px;
+}
+
+.section-heading h2 {
+    font-size: 25px;
+    color: #17192d;
+    margin: 0;
+    padding-left: 15px;
+    border-left: 5px solid #426e62;
+}
+
+.section-heading a {
+    color: #426e62;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Property Cards */
+
+.property-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.property-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+    border: 1px solid #dfe3ed;
+    border-radius: 12px;
+    min-width: 0;
+}
+
+.property-card img {
+    width: 225px;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.property-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.property-info h3 {
+    font-size: 21px;
+    margin: 0 0 10px;
+    color: #17192d;
+}
+
+.property-info p {
+    font-size: 15px;
+    color: #414761;
+    margin: 0 0 15px;
+}
+
+.property-info h4 {
+    font-size: 19px;
+    margin: 0 0 12px;
+    color: #17192d;
+}
+
+.available-status {
+    display: inline-block;
+    background-color: #dff4e5;
+    color: #12612b;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.edit-btn {
+    padding: 10px 18px;
+    background-color: white;
+    border: 1px solid #426e62;
+    border-radius: 7px;
+    color: #426e62;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Booking Table */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.booking-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.booking-table th {
+    background-color: #e3efeb;
+    color: #17192d;
+    text-align: left;
+    padding: 13px 15px;
+    font-size: 15px;
+}
+
+.booking-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #dfe3ed;
+    color: #17192d;
+    font-size: 15px;
+}
+
+.booking-status {
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.pending {
+    background-color: #ffead3;
+    color: #b84b00;
+}
+
+.confirmed {
+    background-color: #d9f2df;
+    color: #12612b;
+}
+
+.cancelled {
+    background-color: #ffe0e3;
+    color: #a21c27;
+}
+
+.view-btn {
+    background-color: #426e62;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 1000px) {
+
+    .seller-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .property-list {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .seller-container {
+        padding: 18px 12px;
+    }
+
+    .seller-welcome-section {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .seller-welcome-section h1 {
+        font-size: 27px;
+    }
+
+    .seller-welcome-section p {
+        font-size: 14px;
+    }
+
+    .seller-stats {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .stat-card {
+        min-height: 110px;
+        padding: 15px;
+    }
+
+    .stat-icon {
+        width: 60px;
+        height: 60px;
+        min-width: 60px;
+        font-size: 27px;
+    }
+
+    .stat-card h2 {
+        font-size: 25px;
+    }
+
+    .seller-section {
+        padding: 13px;
+    }
+
+    .section-heading h2 {
+        font-size: 19px;
+    }
+
+    .property-card {
+        flex-wrap: wrap;
+    }
+
+    .property-card img {
+        width: 100%;
+        height: 180px;
+    }
+
+    .edit-btn {
+        width: 100%;
+    }
+
+}

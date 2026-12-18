@@ -10,6 +10,7 @@ import FinderDashboard from "./pages/FinderDashboard";
 import RoomsPage from "./pages/RoomsPage";
 import PGPage from "./pages/PGPage";
 import HostelPage from "./pages/HostelPage";
+import Seller from "./pages/Seller";
 function App() {
   return (
     <BrowserRouter>
@@ -31,6 +32,8 @@ function App() {
         <Route path="/pg" element={<PGPage />} />
                 
         <Route path="/hostel" element={<HostelPage />} />
+
+        <Route path="/seller" element={<Seller />} />
       </Routes>
     </BrowserRouter>
   );
